@@ -1,5 +1,7 @@
 # Alexila CLI
 
+Alexila is a service of BearV Holding B.V., established in the Netherlands.
+
 `attest` is the command line tool of Alexila. A software supplier runs it in
 its own environment and hands a customer a signed statement about a product,
 **without sharing source code**.
@@ -117,6 +119,11 @@ Ed25519, a classical algorithm. An attestation is not legal advice and does
 not establish compliance with a law or standard.
 
 ## Licence
+
+BearV Holding B.V. is the licensor. The licence in the v0.1.0 archives names
+Alexila, which is that company's service; from the next release it names BearV
+Holding B.V. itself. The general terms, in Dutch, are at
+<https://alexila.com/terms>.
 
 The CLI is not open source. It is free to run internally and in your CI/CD
 pipelines to make and verify Alexila attestations. The terms are in
