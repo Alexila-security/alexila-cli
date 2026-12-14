@@ -123,7 +123,7 @@ not establish compliance with a law or standard.
 BearV Holding B.V. is the licensor. The licence in the v0.1.0 archives names
 Alexila, which is that company's service; from the next release it names BearV
 Holding B.V. itself. The general terms, in Dutch, are at
-<https://alexila.com/terms>.
+<https://alexila.com/voorwaarden>.
 
 The CLI is not open source. It is free to run internally and in your CI/CD
 pipelines to make and verify Alexila attestations. The terms are in
